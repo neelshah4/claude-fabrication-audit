@@ -5,6 +5,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 versioning is calendar-based (`YYYY.M.D`), matching the skill's own dated version
 string rather than imposing a semantic version it does not have.
 
+## [2026.11.30] - 2026-11-30
+
+### Changed
+- Execution mode: when the `Agent`/`Task` tool is available, dispatching the `fabrication-auditor` subagent is required, so the loop that wrote the draft does not audit it. The audit runs inline only on a surface with no Agent tool, and the output then says it ran inline. Before this release the dispatch was a preference.
+
 ## [2026.11.27] - 2026-11-27
 
 ### Changed
